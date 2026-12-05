@@ -1,0 +1,97 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: #111827;
+  color: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+
+.navbar-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #facc15;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: #e5e7eb;
+  text-decoration: none;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background: #facc15;
+  color: #111827;
+}
+
+.search-form {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+}
+
+.search-form input {
+  min-width: 190px;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+.search-form button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #facc15;
+  color: #111827;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  .navbar-inner {
+    justify-content: center;
+  }
+
+  .search-form {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .search-form input {
+    flex: 1;
+  }
+}
+.navbar .brand-title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.navbar .nav-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}

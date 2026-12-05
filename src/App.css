@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b1120;
+  color: #f9fafb;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.page {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px 70px;
+}
+
+.page h1 {
+  margin: 0 0 28px;
+  font-size: 2rem;
+}
+
+.empty-message {
+  color: #9ca3af;
+  text-align: center;
+  padding: 30px 0;
+}

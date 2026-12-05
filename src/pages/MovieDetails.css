@@ -1,0 +1,80 @@
+.movie-details-page {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.movie-hero {
+  display: grid;
+  grid-template-columns: minmax(220px, 300px) 1fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.movie-poster {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.4);
+}
+
+.movie-information h1 {
+  margin: 0 0 12px;
+}
+
+.meta {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  color: #d1d5db;
+}
+
+.genres {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 18px 0;
+}
+
+.genres span {
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: #374151;
+  color: #f9fafb;
+  font-size: 0.85rem;
+}
+
+.cast-grid {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 20px;
+}
+
+.cast-card {
+  background: #1f2937;
+  border-radius: 14px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.cast-card img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.cast-card h3 {
+  margin: 12px 10px 5px;
+  font-size: 0.98rem;
+}
+
+.cast-card p {
+  margin: 0 10px 14px;
+  color: #9ca3af;
+  font-size: 0.88rem;
+}
+
+@media (max-width: 760px) {
+  .movie-hero {
+    grid-template-columns: 1fr;
+  }
+}
